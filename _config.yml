@@ -175,7 +175,6 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
-  - _site/
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -187,13 +186,10 @@ exclude:
   - Gemfile.lock
   - INSTALL.md
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
-  - readme_preview/
   - vendor
   - _pages/blog.md
   - _posts/
