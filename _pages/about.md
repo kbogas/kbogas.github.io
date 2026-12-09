@@ -18,7 +18,7 @@ scholar:
 announcements:
   enabled: true
   scrollable: false
-  limit: 3
+  limit: 5
 ---
 
 <p class="research-intro">I develop efficient methods for learning and reasoning over graphs, with applications in biomedical discovery and financial document analysis.</p>
