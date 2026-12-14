@@ -50,11 +50,12 @@
       <a class="skip-link" href="#top">Skip to content</a>
       <a class="nav__logo" href="{{ '/' | relative_url }}"><span class="mark" data-mark="ring" aria-hidden="true"></span>K. Bougiatiotis</a>
       <nav class="nav__links" aria-label="Main">
-        {% assign links = 'Projects,News,CV' | split: ',' %}
+        {% assign links = 'Projects,News' | split: ',' %}
         {% for label in links %}
           {% assign path = label | downcase | prepend: '/' | append: '/' %}
           <div class="nav__item"><a class="nav__link" href="{{ path | relative_url }}"{% if page.url == path %} aria-current="page"{% endif %}>{{ label }}</a></div>
         {% endfor %}
+        <div class="nav__item"><a class="nav__link" href="{{ '/assets/pdf/resume.pdf' | relative_url }}">CV</a></div>
       </nav>
       <div class="nav__actions">
         <a class="nav__link" href="mailto:{{ site.email }}">Email ↗</a>
