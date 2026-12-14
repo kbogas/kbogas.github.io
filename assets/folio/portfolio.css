@@ -1,17 +1,12 @@
-@font-face {
-  font-family: "Albert Sans";
-  src: url(albert.woff2) format("woff2");
-  font-weight: 400 600;
-  font-display: swap;
-}
 :root {
   color-scheme: dark;
   --p-bg: #161819; --p-surface: #1e2122; --p-ink: #f4f6f5; --p-muted: #aeb8b3;
   --p-accent: #a1ffcb; --p-accent-ink: #161819; --p-action: #a1ffcb; --p-action-ink: #161819;
   --paper-marker: #a1ffcb;
   --network-filter: grayscale(1) invert(1);
-  --font-display: "Albert Sans", system-ui, sans-serif;
-  --font-text: "Albert Sans", system-ui, sans-serif;
+  --font-display: var(--font-overlock);
+  --font-text: var(--font-overlock);
+  --font-mono: var(--font-overlock);
   --display-weight: 400;
   --display-tracking: -0.025em;
   --display-tracking-xl: -0.035em;
@@ -107,6 +102,7 @@ ol.bibliography article:target { background: var(--surface); }
 summary { cursor: pointer; font-weight: 500; }
 summary::before { content: '+ '; white-space: pre; }
 details[open] summary::before { content: '− '; }
+:is(pre, code, kbd, samp) { font-family: var(--font-text); }
 pre { background: var(--surface); padding: 16px; white-space: pre-wrap; font-size: 14px; }
 main > section.section { height: auto; min-height: 100svh; }
 main > section.section > .wrap { height: auto; }

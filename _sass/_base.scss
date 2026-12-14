@@ -4,6 +4,13 @@
 
 // Typography
 
+body,
+pre,
+code,
+kbd,
+samp {
+  font-family: var(--font-overlock);
+}
 
 article {
   margin-top: 3rem;
@@ -206,7 +213,6 @@ ul.task-list input[type="checkbox"] {
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-family: monospace;
 
     p {
       display: inline-block;
