@@ -1,6 +1,7 @@
 ---
 layout: page
 title: FastRank
+map_label: FastRank
 description: Estimating tensor rank from spectral energy, without repeatedly computing tensor decompositions.
 permalink: /projects/fastrank/
 importance: 0

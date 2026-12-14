@@ -8,10 +8,15 @@ Source of [kbogas.github.io](https://kbogas.github.io), built with [Jekyll](http
 - `_news/` — short news/announcement entries
 - `_projects/` — project cards grouped by category
 - `_bibliography/papers.bib` — publications rendered with jekyll-scholar
-- `_data/` — socials, coauthors, venues and CV data
-- `assets/` — images, CSS, JS and other static assets
+- `_pages/cv.md` — academic profile and supervision
+- `_data/socials.yml` — Google Scholar and GitHub identifiers
+- `assets/folio/` — portfolio styles, scripts, local Albert Sans font and network illustration
+
+The homepage shows the five latest news items, papers marked `selected={true}` and projects with a `map_label`. Keep three map labels for the three positions around the portrait.
 
 ## Local development
+
+Use Ruby 3.3, Bundler and ImageMagick.
 
 ```bash
 bundle install
@@ -22,7 +27,7 @@ Then open http://localhost:4000. The generated site is written to `_site/` (igno
 
 ## Deployment
 
-Pushing to `main`/`master` triggers `.github/workflows/jekyll.yml`, which builds the site and deploys it to GitHub Pages.
+Choose **GitHub Actions** as the Pages source. Pushing to `main`/`master` triggers `.github/workflows/jekyll.yml`, which builds the site and deploys it to GitHub Pages. To check the deployment build locally, run `JEKYLL_ENV=production bundle exec jekyll build`.
 
 ## License
 

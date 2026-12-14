@@ -1,0 +1,26 @@
+---
+layout: page
+permalink: /projects/
+title: Projects
+description: Research, experiments, open datasets and collaborations.
+display_categories: [Research, Experiments & tools, Datasets, Demos, Projects, Actions]
+---
+
+<nav class="categories" aria-label="Project categories">
+{% for category in page.display_categories %}
+  <a class="link" href="#{{ category | slugify }}">{{ category | replace: 'Projects', 'Collaborations' }}</a>
+{% endfor %}
+</nav>
+{% for category in page.display_categories %}
+  <h2 id="{{ category | slugify }}">{{ category | replace: 'Projects', 'Collaborations' }}</h2>
+  {% assign projects = site.projects | where: 'category', category | sort: 'importance' %}
+  {% for project in projects %}
+    <a class="project" href="{% if project.redirect %}{{ project.redirect | escape }}{% else %}{{ project.url | relative_url }}{% endif %}">
+      <div>
+        <h3>{{ project.title | escape }} {% if project.redirect %}↗{% else %}→{% endif %}</h3>
+        <p>{{ project.description | escape }}</p>
+      </div>
+      {% if project.img_alt %}<img loading="lazy" src="{{ project.img | relative_url }}" alt="{{ project.img_alt | escape }}">{% endif %}
+    </a>
+  {% endfor %}
+{% endfor %}

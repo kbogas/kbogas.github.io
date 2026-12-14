@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Prime Adjacency Matrices & Bag of Paths
+map_label: Prime Adjacency Framework
 description: Compact multi-relational graph representations and path features for node, edge, and graph prediction.
 permalink: /projects/pam-bop/
 importance: 1

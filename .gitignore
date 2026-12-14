@@ -1,5 +1,6 @@
 # Jekyll build output and caches
 _site/
+.taste-skill/
 .jekyll-cache/
 .jekyll-metadata
 .sass-cache/

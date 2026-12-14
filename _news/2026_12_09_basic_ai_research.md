@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Advising Greece on basic AI research as a strategic priority
 date: 2026-12-09
 inline: true
 ---

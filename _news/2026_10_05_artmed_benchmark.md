@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Comparing deep learning and path analysis for drug interaction prediction
 date: 2026-10-05
 inline: true
 ---

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: SeeGraph
+map_label: SeeGraph
 description: A small Streamlit tool for exploring selected nodes, relations, and neighbourhoods in a knowledge graph.
 permalink: /projects/seegraph/
 importance: 1

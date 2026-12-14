@@ -1,5 +1,6 @@
 ---
 layout: post
+title: Two preprints on graph tools for small language models at ESWC
 date: 2026-07-14
 inline: true
 ---

@@ -1,5 +1,6 @@
 ---
 layout: post
+title: FastRank published in the AISTATS 2026 proceedings
 date: 2026-08-30
 inline: true
 ---
